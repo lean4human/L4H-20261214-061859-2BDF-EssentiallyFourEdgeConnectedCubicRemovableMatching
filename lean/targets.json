@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "83ee62af7fc20a24ee581a2d1802ab692b5b1a0ba68aeba3911419fd560dd6af",
-      "source": {
-        "revision": "1e6bc8e039c1aef9e7936f15f31f0c073a8f53f6",
-        "path": "README.md",
-        "sha256": "802017e32bf4f695210879207e2a5bad3582b21315057c6115a22ad1a30b434f",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 11, Lemma 4.6",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "An essentially four-edge-connected cubic graph on $n\\ge 8$ vertices has an admissible matching avoiding any specified edge and of size at least $\\lceil(n+2)/3\\rceil$.",
@@ -36,7 +23,44 @@
           "title": "本质四边连通图中的指定边匹配界",
           "value": "该条核对原文给出的图论结论及其量词。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the exact order threshold and integer rounding in the statement where applicable. A cubic graph with four vertices is the complete graph.",
+        "correspondence": {
+          "conclusion": "An essentially four-edge-connected cubic graph on $n\\ge 8$ vertices has an admissible matching avoiding any specified edge and of size at least $\\lceil(n+2)/3\\rceil$.",
+          "correspondence": "This result supplies the precise graph-theoretic assertion stated in lemma 4.6.",
+          "definitions": "The selected target file gives the finite graph definitions.",
+          "hypotheses": "Graphs, connectivity and matchings have the scope stated in this result. The order is the number of vertices. The vertex and edge versions of connectivity use their respective deletion rules. The Lean model gives distinct identities to parallel edges.",
+          "reviewer": "site-review-4ZK6plvojeQfUeY3XYdhPFd_n8oWMkDRK60KDmD60SI",
+          "scope": "Page 11, Lemma 4.6",
+          "source_statement": "admissible matching"
+        },
+        "dependencies": "Mathlib finite sets, graphs and walks. Multigraph targets label individual edges.",
+        "domains": "Finite vertex sets. Multigraph edge identities and weight domains are explicit where used.",
+        "evidence": {
+          "audit_sha256": "8d428017b95e2095d99f8263e8435ba2d51ab223ed1b4c78a68c6b8b9c2015f5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "08a2eb9d9be149198c1569e9d25bcdb15a042ed87c736e10163aec6e996748fc"
+        },
+        "nonvacuity": "Complete and bipartite cubic graphs supply simple finite controls. Larger-order universal claims quantify every graph above the threshold.",
+        "preparer": "site-publication-1e6bc8e039c1aef9e7936f15f31f0c073a8f53f6",
+        "reviewer": "site-review-4ZK6plvojeQfUeY3XYdhPFd_n8oWMkDRK60KDmD60SI",
+        "source_sha256": "802017e32bf4f695210879207e2a5bad3582b21315057c6115a22ad1a30b434f",
+        "target_digest": "83ee62af7fc20a24ee581a2d1802ab692b5b1a0ba68aeba3911419fd560dd6af"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 11, Lemma 4.6",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026.",
+        "revision": "1e6bc8e039c1aef9e7936f15f31f0c073a8f53f6",
+        "sha256": "802017e32bf4f695210879207e2a5bad3582b21315057c6115a22ad1a30b434f"
+      },
+      "state": "ready",
+      "target_digest": "83ee62af7fc20a24ee581a2d1802ab692b5b1a0ba68aeba3911419fd560dd6af"
     }
   }
 }
