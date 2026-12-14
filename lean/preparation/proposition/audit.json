@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At order eight the bound is four, as supplied by a Hamilton cycle through the selected edge.",
+      "clause": "source-claim",
+      "conclusion": "The target gives at least the matching ceiling of the order plus two divided by three, avoiding the specified edge.",
+      "definitions": "The multigraph presentation is restricted to simple input. Protection is a singleton and admissibility preserves bridgeless connectivity.",
+      "dependencies": "Uses finite edge sets, endpoint equality, deletion and the cut characterization of essential four-edge connectivity.",
+      "hypotheses": "The graph is cubic, essentially four-edge-connected and of order at least eight.",
+      "nonvacuity": "The cube provides the boundary example and the complement of an appropriate Hamilton cycle is an admissible matching.",
+      "quantifiers": "Each specified edge in each graph satisfying the structural hypotheses has its own admissible matching.",
+      "scope_and_credit": "Lemma 4.6 is the one-protected-edge case in an essentially four-edge-connected graph.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "08a2eb9d9be149198c1569e9d25bcdb15a042ed87c736e10163aec6e996748fc",
+  "repository": "lean4human/L4H-20261214-061859-2BDF-EssentiallyFourEdgeConnectedCubicRemovableMatching",
+  "reviewer_operation": "site-review-4ZK6plvojeQfUeY3XYdhPFd_n8oWMkDRK60KDmD60SI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Each specified edge in each graph satisfying the structural hypotheses has its own admissible matching. The multigraph presentation is restricted to simple input. Protection is a singleton and admissibility preserves bridgeless connectivity. The graph is cubic, essentially four-edge-connected and of order at least eight. The target gives at least the matching ceiling of the order plus two divided by three, avoiding the specified edge. At order eight the bound is four, as supplied by a Hamilton cycle through the selected edge. The cube provides the boundary example and the complement of an appropriate Hamilton cycle is an admissible matching.",
+  "source_digest": "802017e32bf4f695210879207e2a5bad3582b21315057c6115a22ad1a30b434f",
+  "target_id": "proposition"
+}
